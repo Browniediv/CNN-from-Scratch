@@ -37,18 +37,6 @@ The model is trained on the Fashion MNIST dataset for image classification tasks
 
 ---
 
-## Dataset
-
-The project uses the Fashion MNIST dataset:
-
-* 60,000 training images
-* 10,000 test images
-* 10 clothing categories
-
-Dataset source:
-[https://github.com/zalandoresearch/fashion-mnist](https://github.com/zalandoresearch/fashion-mnist)
-
----
 
 ## Model Accuracy
 
